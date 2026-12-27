@@ -2,7 +2,7 @@
 
 **Business question:** Which customers, states and product categories drive Diwali e-commerce sales in India?
 
-**Data:** 11,231 cleaned transactions from a public Diwali sales dataset. Raw data is not published here because it contains customer names.
+**Data:** 11,231 cleaned transactions from a public Diwali sales dataset. Customer names and IDs are removed from the published data file.
 
 **Tools:** Excel, Python (Pandas), SQL (SQLite), Power BI.
 
@@ -20,4 +20,8 @@
 ## Files
 - `analysis.py` - Python analysis
 - `analysis_queries.sql` - SQL business queries
+- `data/diwali_raw.csv` - anonymised dataset, names and IDs removed
 - `results.json` - verified summary results
+
+## How to run
+Install pandas, then run `python analysis.py`. The script cleans the data, prints key figures, creates the SQLite database and runs the SQL queries.
