@@ -1,0 +1,49 @@
+{
+  "rows_before": 11251,
+  "rows_after": 11231,
+  "null_amount_removed": 12,
+  "total_sales": 106178828.43,
+  "total_orders": 27955,
+  "total_transactions": 11231,
+  "avg_amount_per_order": 3798.21,
+  "top5_states": {
+    "Uttar Pradesh": 19346055.0,
+    "Maharashtra": 14404467.0,
+    "Karnataka": 13523540.0,
+    "Delhi": 11603819.45,
+    "Madhya Pradesh": 8101142.0
+  },
+  "top5_categories": {
+    "Food": 33933883.5,
+    "Clothing & Apparel": 16484472.0,
+    "Electronics & Gadgets": 15607657.0,
+    "Footwear & Shoes": 15575209.45,
+    "Furniture": 5440051.99
+  },
+  "sales_by_gender": {
+    "F": 74307682.43,
+    "M": 31871146.0
+  },
+  "orders_by_gender": {
+    "F": 19534,
+    "M": 8421
+  },
+  "sales_by_age_group": {
+    "26-35": 42581768.94,
+    "36-45": 22135136.49,
+    "18-25": 17235530.0,
+    "46-50": 9207844.0,
+    "51-55": 8237909.0,
+    "55+": 4080987.0,
+    "0-17": 2699653.0
+  },
+  "top_occupation": {
+    "IT Sector": 14741862.0
+  },
+  "top_state": {
+    "Uttar Pradesh": 19346055.0
+  },
+  "top_category": {
+    "Food": 33933883.5
+  }
+}
